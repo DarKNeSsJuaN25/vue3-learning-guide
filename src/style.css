@@ -1,0 +1,7 @@
+/*
+ * Los estilos globales básicos permiten que el proyecto se enfoque en la
+ * arquitectura Vue y en la comunicación entre componentes.
+ */
+:root {
+  font-family: Inter, system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
